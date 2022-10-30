@@ -11,11 +11,11 @@ Points 1, 2, 3, 4 explicitly (indicated by text or picture in "candidate sign"),
   > Сonditions:
 * Point#3
   > Time:‎<br />
-  > Position:‎ **9128.565430, 1178.466309, 20449.406250<br />
+  > Position:‎ **9128.565430, 1178.466309, 20449.406250**<br />
   > Сonditions:
 * Point#4
   > Time:‎<br />
-  > Position: **9128.652344, 997.315063, 0.807110‎<br />
+  > Position: **9128.652344, 997.315063, 0.807110**‎<br />
   > Сonditions:
 * Point#5
   > Time:‎<br />
