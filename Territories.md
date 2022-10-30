@@ -1,0 +1,5 @@
+1. The Grand Canyon. Parallel 692
+2. Big underground complex 693/088 (left boundary) 693/166 (right boundary)
+3. Small underground complex 715/035 (right border)
+4. Land of the Free 770/050 (lower right-hand corner)
+5. Small Canyon 693/088 to 795/066
