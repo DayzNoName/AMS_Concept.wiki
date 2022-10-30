@@ -3,3 +3,4 @@
 3. Small underground complex 715/035 (right border)
 4. Land of the Free 770/050 (lower right-hand corner)
 5. Small Canyon 693/088 to 795/066
+![](https://cdn.discordapp.com/attachments/952975939162222672/1036250764542234724/unknown.png)
