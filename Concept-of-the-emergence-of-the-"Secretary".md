@@ -19,5 +19,5 @@ Points 1, 2, 3, 4 explicitly (indicated by text or picture in "candidate sign"),
   > Сonditions:
 * Point#5
   > Time:‎<br />
-  > Position:‎ **<9128.155273, 844.827148, 10249.288086**<br />
+  > Position:‎ **9128.155273, 844.827148, 10249.288086**<br />
   > Сonditions:
