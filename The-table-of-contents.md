@@ -1,3 +1,3 @@
-1.
+1. [Territories](https://github.com/DayzNoName/AMS_Concept/wiki/Territories)
 2.
 3.
