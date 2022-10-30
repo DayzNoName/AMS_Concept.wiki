@@ -3,7 +3,7 @@ Points 1, 2, 3, 4 explicitly (indicated by text or picture in "candidate sign"),
 ### The secretary's appearance points.
 * Point#1
   > Time:‎<br />
-  > Position:‎**19379.277344, 605.625916, 2033.216553**<br />
+  > Position: ‎**19379.277344, 605.625916, 2033.216553**<br />
   > Сonditions:
 * Point#2
   > Time:‎<br />
