@@ -1,1 +1,1 @@
-1. Secretary.
+1. [Secretary.](https://github.com/DayzNoName/AMS_Concept/wiki/Secretary.)
