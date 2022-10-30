@@ -7,7 +7,7 @@ Points 1, 2, 3, 4 explicitly (indicated by text or picture in "candidate sign"),
   > Сonditions:
 * Point#2
   > Time:‎<br />
-  > Position: **1121.014160, 832.510376, 2007.282837**‎<br />
+  > Position: **1121.014160, 832.510376, 2033.216553**‎<br />
   > Сonditions:
 * Point#3
   > Time:‎<br />
